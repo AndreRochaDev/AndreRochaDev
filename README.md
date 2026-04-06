@@ -1,16 +1,20 @@
-## Hi there 👋
+## Hey, I'm André 👋
 
-<!--
-**AndreRochaDev/AndreRochaDev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI Transformation Architect · Solutions Architect · Builder**
 
-Here are some ideas to get you started:
+I help companies move beyond experimenting with AI — embedding agents, MCP servers, 
+and LLM-powered workflows into daily engineering practice.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I'm working with
+- 🏗️ .NET / C# · Azure · Kubernetes
+- 🤖 AI Agents · MCP Servers · Claude · OpenAI · Gemini
+- ⛓️ Hedera · Tagion · Distributed Ledger
+- 🔧 n8n · GitHub Copilot · Kilo Code · Cline · Antigravity
+
+### What I build
+- MCP servers connecting AI agents to SQL, S3, Linear, Trello, Figma
+- AI-powered document validation with vision models
+- Architecture standards across multi-team engineering orgs
+- Greenfield products on .NET/Azure/Kubernetes
+
+📍 Portugal · [LinkedIn](https://linkedin.com/in/andreaarocha)
