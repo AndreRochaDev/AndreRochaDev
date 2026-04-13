@@ -8,7 +8,9 @@ I help organizations bridge the gap between AI experimentation and production re
 
 ### 🧠 Strategy & Philosophy
 I believe AI is a tool for leverage, not a replacement for business logic. 
-👉 [**AI Won’t Save Your Business, Strategy Will**](https://medium.com/@kuriseest_35173/ai-wont-save-your-business-strategy-will-e6a66b26f143)
+
+* 👉 [**AI Won’t Save Your Business, Strategy Will**](https://medium.com/@kuriseest_35173/ai-wont-save-your-business-strategy-will-e6a66b26f143)
+* 👉 [**Your AI Problem is Actually a Communication Problem**](https://medium.com/@kuriseest_35173/your-ai-problem-is-actually-a-communication-problem-f3ffdc89a243)
 
 ---
 
