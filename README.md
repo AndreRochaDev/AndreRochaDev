@@ -14,6 +14,16 @@ I believe AI is a tool for leverage, not a replacement for business logic.
 
 ---
 
+### ➰ Human in the Loop series
+A series about the psychology of software development
+* 👉 [**Part 1 - The Bottleneck Isn’t Writing Code Anymore. It’s Understanding It.**](https://medium.com/@andre_rocha_ai/the-bottleneck-isnt-writing-code-anymore-it-s-understanding-it-81bb35d85764)
+* 👉 [**Part 2 - Your Juniors Have All the Answers. What They’ve Lost Is Role Models.**](https://medium.com/@andre_rocha_ai/your-juniors-have-all-the-answers-what-theyve-lost-is-role-models-1f2ec7564850)
+* 👉 [**Part 3 - Your Developers Are Shipping More Than Ever. And Feeling Less Than Ever.**](https://medium.com/@andre_rocha_ai/your-developers-are-shipping-more-than-ever-and-feeling-less-than-ever-19ed5e531c66)
+* 👉 [**Part 4 - Your Developers Get Along Fine. That’s Not the Same as a Team.**](https://medium.com/@andre_rocha_ai/your-developers-get-along-fine-thats-not-the-same-as-a-team-cf6258b449b0)
+
+
+---
+
 ### 🏗️ Core Focus
 * **Agentic Infrastructure:** Designing and deploying **MCP Servers** to connect LLMs to proprietary data (SQL, S3) and project tools (Linear, Trello, Figma).
 * **AI-Powered Workflows:** Architecting automated document validation systems using vision models and custom n8n flows.
